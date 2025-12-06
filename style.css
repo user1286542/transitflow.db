@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+input, select, textarea {
+    padding: 8px;
+    width: 250px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+h2 {
+    margin-top: 20px;
+}
